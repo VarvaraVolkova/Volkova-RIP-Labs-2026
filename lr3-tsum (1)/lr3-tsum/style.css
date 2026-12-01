@@ -1,0 +1,87 @@
+:root { --ink: #111; --muted: #777; --line: #e5e2dd; --bg: #fff; --beige: #f5f2ed; }
+body { font-family: 'Inter', Helvetica, Arial, sans-serif; color: var(--ink); background: var(--bg); font-weight: 400; }
+h1, h2, h3, .serif { font-family: 'Playfair Display', Georgia, serif; font-weight: 400; }
+a { color: inherit; text-decoration: none; }
+
+/* верхняя полоса */
+.topbar { background: var(--ink); color: #fff; font-size: 12px; letter-spacing: .08em; text-align: center; padding: 8px 0; text-transform: uppercase; }
+
+/* шапка */
+.site-header { border-bottom: 1px solid var(--line); background: #fff; position: sticky; top: 0; z-index: 50; }
+.logo { font-family: 'Playfair Display', Georgia, serif; font-size: 40px; letter-spacing: .35em; padding-left: .35em; cursor: pointer; line-height: 1; }
+.header-tools { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; }
+.header-tools span { margin-left: 24px; cursor: pointer; }
+.main-nav { display: flex; justify-content: center; gap: 36px; flex-wrap: wrap; padding: 14px 0; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; }
+.main-nav a { padding-bottom: 4px; border-bottom: 1px solid transparent; transition: border-color .2s; }
+.main-nav a:hover { border-color: var(--ink); }
+.main-nav a.sale { color: #b3261e; }
+
+/* карусель */
+.hero .carousel-item { height: 620px; background: #222; }
+.hero .carousel-item img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; opacity: .85; }
+.hero .carousel-caption { text-align: left; left: 8%; right: auto; bottom: 22%; max-width: 520px; background: none; padding: 0; }
+.hero .carousel-caption .eyebrow { font-size: 12px; letter-spacing: .25em; text-transform: uppercase; margin-bottom: 14px; }
+.hero .carousel-caption h2 { font-size: 56px; line-height: 1.08; margin-bottom: 18px; }
+.hero .carousel-caption p { font-size: 16px; font-weight: 300; margin-bottom: 26px; }
+.btn-tsum { background: #fff; color: var(--ink); border: 1px solid #fff; border-radius: 0; padding: 14px 36px; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; transition: all .2s; }
+.btn-tsum:hover { background: transparent; color: #fff; }
+.btn-dark-tsum { background: var(--ink); color: #fff; border: 1px solid var(--ink); border-radius: 0; padding: 16px 36px; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; transition: all .2s; }
+.btn-dark-tsum:hover { background: #fff; color: var(--ink); }
+.carousel-indicators [data-bs-target] { width: 36px; height: 2px; }
+
+/* бренды */
+.brands { border-bottom: 1px solid var(--line); }
+.brands .brand { font-family: 'Playfair Display', Georgia, serif; font-size: 20px; letter-spacing: .2em; text-transform: uppercase; color: #555; padding: 26px 22px; cursor: pointer; transition: color .2s; }
+.brands .brand:hover { color: var(--ink); }
+
+/* заголовки секций */
+.section-title { font-size: 34px; text-align: center; margin: 64px 0 8px; }
+.section-sub { text-align: center; color: var(--muted); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 40px; }
+
+/* карточки */
+.p-card { cursor: pointer; margin-bottom: 36px; }
+.p-card .p-img { position: relative; overflow: hidden; background: var(--beige); aspect-ratio: 4 / 5; }
+.p-card img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.p-card:hover img { transform: scale(1.05); }
+.p-card .p-badge { position: absolute; top: 12px; left: 12px; background: #fff; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; padding: 4px 10px; }
+.p-card .p-brand { font-size: 12px; letter-spacing: .15em; text-transform: uppercase; margin-top: 14px; font-weight: 500; }
+.p-card .p-title { font-size: 14px; color: var(--muted); margin: 2px 0 6px; }
+.p-card .p-price { font-size: 14px; }
+.p-card .p-old { color: var(--muted); text-decoration: line-through; margin-left: 8px; }
+
+/* баннер */
+.promo-banner { background: var(--beige); text-align: center; padding: 70px 20px; margin: 30px 0 0; }
+.promo-banner h3 { font-size: 36px; margin-bottom: 12px; }
+
+/* страница товара */
+.crumbs { font-size: 12px; letter-spacing: .08em; color: var(--muted); text-transform: uppercase; padding: 22px 0; }
+.crumbs span.link { cursor: pointer; } .crumbs span.link:hover { color: var(--ink); }
+.gallery .carousel-item { aspect-ratio: 4 / 5; background: var(--beige); }
+.gallery .carousel-item img { width: 100%; height: 100%; object-fit: cover; }
+.gallery .carousel-control-prev-icon, .gallery .carousel-control-next-icon { filter: invert(1); }
+.thumbs { display: flex; gap: 10px; margin-top: 10px; }
+.thumbs img { width: 72px; height: 90px; object-fit: cover; cursor: pointer; opacity: .55; border: 1px solid transparent; }
+.thumbs img.active { opacity: 1; border-color: var(--ink); }
+.pd-brand { font-size: 14px; letter-spacing: .2em; text-transform: uppercase; font-weight: 500; }
+.pd-title { font-size: 34px; margin: 6px 0 16px; }
+.pd-price { font-size: 24px; margin-bottom: 26px; }
+.size-btn { border: 1px solid var(--line); background: #fff; min-width: 54px; padding: 10px 0; margin: 0 8px 8px 0; font-size: 13px; cursor: pointer; transition: all .15s; }
+.size-btn:hover, .size-btn.active { border-color: var(--ink); background: var(--ink); color: #fff; }
+.accordion-button:not(.collapsed) { background: var(--beige); color: var(--ink); box-shadow: none; }
+.accordion-item { border-radius: 0 !important; }
+.btn-back { background: none; border: 0; padding: 0; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink); }
+.btn-back:hover { text-decoration: underline; }
+
+/* подвал */
+.site-footer { background: var(--ink); color: #bbb; margin-top: 90px; padding: 60px 0 30px; font-size: 13px; }
+.site-footer h6 { color: #fff; letter-spacing: .15em; text-transform: uppercase; font-size: 12px; margin-bottom: 18px; }
+.site-footer li { margin-bottom: 10px; list-style: none; }
+.site-footer ul { padding: 0; }
+.footer-logo { font-family: 'Playfair Display', Georgia, serif; font-size: 34px; letter-spacing: .35em; color: #fff; }
+
+@media (max-width: 768px) {
+    .hero .carousel-item { height: 440px; }
+    .hero .carousel-caption h2 { font-size: 34px; }
+    .main-nav { gap: 18px; font-size: 11px; }
+    .logo { font-size: 28px; }
+}
