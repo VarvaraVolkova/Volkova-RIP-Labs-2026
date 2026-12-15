@@ -1,0 +1,23 @@
+{
+  "name": "tsum-express-lab",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Учебный проект ЦУМ: Express REST API и XMLHttpRequest (ЛР 4–5)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "node --test",
+    "test:service": "node --test test/service.test.js",
+    "test:ajax": "node --test test/ajax.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
