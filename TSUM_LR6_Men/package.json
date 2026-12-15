@@ -1,0 +1,7 @@
+{
+  "name":"tsum-lab6", "version":"6.0.0", "private":true,
+  "scripts":{"dev":"vite --config vite.config.mjs","build":"vite build --config vite.config.mjs","preview":"vite preview --config vite.config.mjs","start":"npm run build && node src/index.js","server":"node src/index.js","test":"node --test","test:unit":"node --test test/fetch.test.mjs test/homework.test.mjs test/service.test.js","branches":"node scripts/export-branches.cjs"},
+  "engines":{"node":">=18"},
+  "dependencies":{"express":"^5.1.0","three":"0.160.0"},
+  "devDependencies":{"vite":"^6.3.5"}
+}

@@ -1,0 +1,84 @@
+[
+  {
+    "id": 1,
+    "src": "/assets/photos/mvst-sable.jpg",
+    "title": "Шуба из соболя",
+    "text": "Подборка новых поступлений. Коричневая шуба из соболя с широким отложным воротником.",
+    "brand": "MVST",
+    "price": 11950000,
+    "category": "Женское"
+  },
+  {
+    "id": 2,
+    "src": "/assets/photos/dolce-my-sicily.jpg",
+    "title": "Сумка My Sicily",
+    "text": "Подборка новых поступлений. Бежевая сумка с верхней ручкой, клапаном и золотистой фурнитурой.",
+    "brand": "DOLCE & GABBANA",
+    "price": 313500,
+    "category": "Женское"
+  },
+  {
+    "id": 3,
+    "src": "/assets/photos/blumarine-blouse.jpg",
+    "title": "Блузка из вискозы",
+    "text": "Подборка новых поступлений. Красная блузка с рюшами, завязками и широкими манжетами.",
+    "brand": "BLUMARINE",
+    "price": 185000,
+    "category": "Женское"
+  },
+  {
+    "id": 4,
+    "src": "/assets/photos/jacquemus-vanity.jpg",
+    "title": "Сумка Le Petit Vanity",
+    "text": "Подборка новых поступлений. Красная сумка с фактурным тиснением, ручкой и золотистой молнией.",
+    "brand": "JACQUEMUS",
+    "price": 170500,
+    "category": "Женское"
+  },
+  {
+    "id": 5,
+    "src": "/assets/photos/gucci-emblem.jpg",
+    "title": "Портфель GG Emblem medium",
+    "text": "Подборка новых поступлений. Бежевый портфель с монограммой GG и коричневыми кожаными ручками.",
+    "brand": "GUCCI",
+    "price": 335000,
+    "category": "Мужское"
+  },
+  {
+    "id": 6,
+    "src": "/assets/photos/chopard-xps.jpg",
+    "title": "Часы XPS",
+    "text": "Подборка новых поступлений. Часы с круглым светлым циферблатом, золотистым корпусом и коричневым ремешком.",
+    "brand": "CHOPARD",
+    "price": 1943500,
+    "category": "Мужское",
+    "pricePrefix": "от"
+  },
+  {
+    "id": 7,
+    "src": "/assets/photos/mvst-gloves.jpg",
+    "title": "Кожаные перчатки",
+    "text": "Подборка новых поступлений. Тёмно-зелёные кожаные перчатки с плетёной фактурой.",
+    "brand": "MVST",
+    "price": 64600,
+    "category": "Мужское"
+  },
+  {
+    "id": 8,
+    "src": "/assets/photos/burberry-cardholder.jpg",
+    "title": "Футляр для кредитных карт",
+    "text": "Подборка новых поступлений. Коричневый футляр для карт с фирменным клетчатым рисунком.",
+    "brand": "BURBERRY",
+    "price": 35400,
+    "category": "Мужское"
+  },
+  {
+    "id": 9,
+    "src": "/assets/photos/mm6-jeans.jpg",
+    "title": "Джинсы",
+    "text": "Подборка новых поступлений. Синие джинсы свободного кроя с контрастным поясом.",
+    "brand": "MM6",
+    "price": 29400,
+    "category": "Мужское"
+  }
+]
